@@ -1,7 +1,10 @@
 Welcome to the AgoraForge wiki!
 
+# Direction
 
-## Features
+Offer a tool for any community to create, discuss and modify a big document.
+
+# Features
 
 * Root document
 * Account creation
